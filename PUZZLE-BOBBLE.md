@@ -1,1 +1,1 @@
-Welcome to the PUZZLE-BUBBLE wiki!
+Welcome to the PUZZLE-BOBBLE wiki!
